@@ -1,7 +1,11 @@
 ​📖 ALPHA Sequencer: DAW Setup & Routing Guide
+
+
 ​Welcome to the ALPHA Sequencer setup guide!
 ​Because ALPHA Sequencer is a MIDI Generator and does not produce its own audio, you cannot simply drop it onto a track and hear sound. Instead, you need to route the MIDI notes it creates into another track that contains a synthesizer or drum machine.
 ​This guide will show you how to configure the hardware and route the MIDI in Ableton Live, FL Studio, and REAPER.
+
+
 ​🎹 1. Hardware Setup (Arturia MiniLab 3)
 ​ALPHA Sequencer features a custom, seamless hardware integration with the Arturia MiniLab 3.
 ​CRITICAL WINDOWS STEP: On Windows, MIDI ports can only be used by one application at a time. If your DAW is using the MiniLab 3, ALPHA Sequencer cannot connect to it.
@@ -10,6 +14,8 @@
 ​Disable/Uncheck it. (ALPHA Sequencer will connect to the controller directly behind the DAW's back).
 ​The "Takeover" System:
 If you are using multiple instances of ALPHA Sequencer in a single project, they share the physical controller. To send your MiniLab 3's focus to a specific sequencer, simply click anywhere inside that ALPHA Sequencer's plugin window. The physical pads and knobs will instantly snap to match that instance.
+
+
 ​🟢 2. Ableton Live (11 & 12)
 ​Ableton Live makes routing MIDI between tracks very straightforward.
 ​Basic Single-Synth Setup
@@ -23,6 +29,8 @@ If you are using multiple instances of ALPHA Sequencer in a single project, they
 ​Multi-Channel Setup (Polyrhythms to different synths)
 ​ALPHA Sequencer can output 16 different MIDI channels simultaneously.
 ​To route Track 1 of ALPHA to a Bass synth, and Track 2 to a Lead synth, repeat the steps above but change the third dropdown under "MIDI From" from Post FX to the specific MIDI Channel (e.g., 1-ALPHA Sequencer, 2-ALPHA Sequencer).
+
+
 ​🥭 3. FL Studio (21+)
 ​FL Studio uses a "MIDI Port" system to pass data between plugins inside the wrapper.
 ​Routing the Sequencer
@@ -35,6 +43,8 @@ If you are using multiple instances of ALPHA Sequencer in a single project, they
 ​Set its MIDI Input Port to match the exact same number (Port 10).
 ​Hit Play in FL Studio. The ALPHA Sequencer will now trigger your synthesizer.
 ​Note for Multi-Channel routing in FL Studio: To route different ALPHA tracks to different synths, you will need to use Patcher or load multiple target synths and assign them to specific color-mapped MIDI channels using FL Studio's native MIDI routing tools.
+
+
 ​🔪 4. REAPER
 ​REAPER's track architecture doesn't differentiate between Audio and MIDI, making it incredibly flexible for plugins like ALPHA.
 ​Setup & Routing
@@ -46,10 +56,14 @@ If you are using multiple instances of ALPHA Sequencer in a single project, they
 ​Ensure MIDI is set to All -> All (or select a specific channel if you are splitting the ALPHA tracks).
 ​Ensure your target instrument track is armed or monitoring is turned on.
 ​Hit Spacebar to play!
+
+
 ​🚑 Troubleshooting
 ​Q: The sequencer is playing, but I don't hear anything!
 ​A: Check your DAW's routing. Ensure the receiving track's monitoring is set to "IN" or the track is Record-Armed. Double-check that your synth is listening to the correct MIDI channel that ALPHA is transmitting on.
+
 ​Q: My MiniLab 3 LEDs aren't lighting up / The knobs do nothing.
 ​A: On Windows, you must disable the MiniLab 3 in your DAW's global MIDI settings. If the DAW locks the port, ALPHA Sequencer is permanently blocked from talking to the hardware.
+
 ​Q: How do I export the MIDI to my DAW?
 ​A: Click the "FULL MIDI EXPORT" button in the bottom right of the ALPHA UI, or click the small download icon ⭳ next to individual tracks to download just that row. You can then drag and drop the resulting .mid file directly into your DAW's timeline. 
